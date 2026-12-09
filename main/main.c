@@ -16,7 +16,7 @@
 
 #define GPIO_OUT_LEVEL_1 GPIO_NUM_50
 #define GPIO_OUT_LEVEL_2 GPIO_NUM_51
-#define GPIO_OUT_LEVEL_3 GPIO_NUM_53
+#define GPIO_OUT_LEVEL_3 GPIO_NUM_52
 #define GPIO_OUT_EMERGENCY GPIO_NUM_5
 #define GPIO_IN_LEVEL_1 GPIO_NUM_25
 #define GPIO_IN_LEVEL_2 GPIO_NUM_27
@@ -114,7 +114,12 @@ static esp_err_t elevator_gpio_init(void) {
 }
 
 static void update_elevator_gpio_outputs(void) {
-    const int pressed_button = bridge_get_elevator_output_button();
+    const int cabin_button = bridge_get_pressed_elevator_button();
+    // Keep the selected floor output HIGH for the full time its cabin button
+    // is visibly pressed. Scheduled hall calls and emergency signaling still
+    // use the existing output-pulse logic.
+    const int pressed_button = cabin_button >= 0 && cabin_button < 3
+        ? cabin_button : bridge_get_elevator_output_button();
     const gpio_num_t output_pins[] = {
         GPIO_OUT_LEVEL_1, GPIO_OUT_LEVEL_2,
         GPIO_OUT_LEVEL_3, GPIO_OUT_EMERGENCY
