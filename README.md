@@ -131,5 +131,5 @@ La música de fondo es opcional. Para activarla, añade un MP3 que puedas usar b
 | `SLIDER.WAV` | Cambios de valor en las barras de **SETTINGS**. |
 | `Background_Sound.mp3` | Música de fondo. |
 
-ESQUEMA-DIAGRAMA-ELECTRICO-ASCENSOR: [Esquema-Electrico-ASCENSOR.pdf](https://github.com/user-attachments/files/35659461/Esquema-Electrico-ASCENSOR.pdf)
+ESQUEMA-DIAGRAMA-ELECTRICO-ASCENSOR: file:///E:/Tareas_realizadas_cuatrimestre_SEPT-DIC-2025/Controlles_II/Final_Proyect/Esquema-Electrico-ASCENSOR.html
 
