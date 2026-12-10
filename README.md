@@ -131,7 +131,7 @@ La música de fondo es opcional. Para activarla, añade un MP3 que puedas usar b
 | `SLIDER.WAV` | Cambios de valor en las barras de **SETTINGS**. |
 | `Background_Sound.mp3` | Música de fondo. |
 
-ESQUEMA-DIAGRAMA-ELECTRICO-ASCENSOR: ## Esquema eléctrico del ascensor
+## Esquema eléctrico del ascensor
 
-[📄 Ver esquema eléctrico del ascensor](./Esquema-Electrico-ASCENSOR.html)
+[Descargar el visualizador interactivo en HTML](Esquema-Electrico-ASCENSOR.html) y abrirlo en un navegador para explorar el diagrama, buscar componentes y exportar la vista como imagen. También está disponible la [versión PDF](https://github.com/user-attachments/files/35659461/Esquema-Electrico-ASCENSOR.pdf).
 
