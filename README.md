@@ -133,5 +133,5 @@ La música de fondo es opcional. Para activarla, añade un MP3 que puedas usar b
 
 ## Esquema eléctrico del ascensor
 
-[Descargar el visualizador interactivo en HTML](Esquema-Electrico-ASCENSOR.html) y abrirlo en un navegador para explorar el diagrama, buscar componentes y exportar la vista como imagen. También está disponible la [versión PDF](https://github.com/user-attachments/files/35659461/Esquema-Electrico-ASCENSOR.pdf).
+[Abrir el esquema eléctrico interactivo en línea](https://joseph-ramirez-s.github.io/HMI_Code_FP/) para explorar el diagrama, buscar componentes y exportar la vista como imagen. También puedes [descargar el archivo HTML](Esquema-Electrico-ASCENSOR.html) o consultar la [versión PDF](https://github.com/user-attachments/files/35659461/Esquema-Electrico-ASCENSOR.pdf).
 

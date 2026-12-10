@@ -1,0 +1,47 @@
+name: Publicar esquema eléctrico
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - "Esquema-Electrico-ASCENSOR.html"
+      - ".github/workflows/deploy-schematic-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v6
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Preparar solo el esquema
+        run: |
+          mkdir _site
+          cp Esquema-Electrico-ASCENSOR.html _site/index.html
+
+      - name: Subir artefacto de GitHub Pages
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+      - name: Publicar página
+        id: deployment
+        uses: actions/deploy-pages@v4
